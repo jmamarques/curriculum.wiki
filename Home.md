@@ -1,2 +1,9 @@
-Welcome to the curriculum wiki!
-(here)[]
+# Welcome to the curriculum wiki!
+
+## Suggestions
+Put here your suggestions for improvement
+
+## Design
+Put here technologies
+
+## StoryBoards
